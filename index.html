@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figgy Fresh · Estate-Grown Figs in Vancouver</title>
+  <meta name="description" content="Fresh figs, hand-picked from our Vancouver estate trees. $15 for 10 figs. Free delivery across the Lower Mainland." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%87%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- floating blobby background bits -->
+  <div class="blob blob--1"></div>
+  <div class="blob blob--2"></div>
+  <div class="blob blob--3"></div>
+
+  <!-- marquee ticker -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>🍇 ESTATE GROWN</span><span>✦</span><span>HAND PICKED</span><span>✦</span><span>FREE LOWER MAINLAND DELIVERY</span><span>✦</span><span>10 FIGS · $15</span><span>✦</span><span>PICKED THIS MORNING</span><span>✦</span>
+      <span>🍇 ESTATE GROWN</span><span>✦</span><span>HAND PICKED</span><span>✦</span><span>FREE LOWER MAINLAND DELIVERY</span><span>✦</span><span>10 FIGS · $15</span><span>✦</span><span>PICKED THIS MORNING</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- nav -->
+  <header class="nav">
+    <a href="#top" class="logo">Figgy<span>Fresh</span> 🍇</a>
+    <nav class="nav__links">
+      <a href="#figs">The Figs</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#story">Our Estate</a>
+      <a href="#order" class="nav__cta">Order now</a>
+    </nav>
+  </header>
+
+  <!-- hero -->
+  <section class="hero" id="top">
+    <div class="hero__content">
+      <p class="eyebrow">📍 Grown & picked in Vancouver</p>
+      <h1>Absurdly<br /><span class="squiggle">fresh</span> figs,<br />straight off<br />our trees.</h1>
+      <p class="hero__sub">Plump, sun-ripened figs hand-picked from the trees on our estate — never shipped, never sad. Ten juicy figs for <strong>$15</strong>, delivered free across the Lower Mainland.</p>
+      <div class="hero__actions">
+        <a href="#order" class="btn btn--big">Grab a batch →</a>
+        <a href="#figs" class="btn btn--ghost">See the goods</a>
+      </div>
+      <div class="hero__badges">
+        <span>🚚 Free delivery</span>
+        <span>🌳 Estate grown</span>
+        <span>🌅 Picked daily</span>
+      </div>
+    </div>
+    <div class="hero__art">
+      <div class="fig-emoji">🍇</div>
+      <div class="price-pop">
+        <span class="price-pop__num">$15</span>
+        <span class="price-pop__label">for 10 figs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- figs / product -->
+  <section class="figs" id="figs">
+    <h2 class="section-title">Meet the <em>figs</em></h2>
+    <div class="cards">
+      <article class="card card--a">
+        <div class="card__emoji">🍯</div>
+        <h3>Honey-sweet</h3>
+        <p>Sun-ripened on the branch until they're syrupy and jammy inside. No cold-storage mush here.</p>
+      </article>
+      <article class="card card--b">
+        <div class="card__emoji">✋</div>
+        <h3>Hand-picked</h3>
+        <p>We pick each fig by hand the morning it goes out. What you get was on a tree hours ago.</p>
+      </article>
+      <article class="card card--c">
+        <div class="card__emoji">🌳</div>
+        <h3>From our estate</h3>
+        <p>Grown on our own Vancouver estate trees. Zero middlemen, zero warehouses, zero nonsense.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- delivery banner -->
+  <section class="delivery" id="delivery">
+    <div class="delivery__inner">
+      <h2>Free delivery,<br />all over the <span class="hl">Lower Mainland</span>.</h2>
+      <p>Vancouver, Burnaby, Richmond, Surrey, North Van, Coquitlam, New West & beyond — we bring the figs to your door at no extra cost. Order today, figs tomorrow.</p>
+      <div class="pill-row">
+        <span class="pill">Vancouver</span>
+        <span class="pill">Burnaby</span>
+        <span class="pill">Richmond</span>
+        <span class="pill">Surrey</span>
+        <span class="pill">North Van</span>
+        <span class="pill">Coquitlam</span>
+        <span class="pill">New West</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- order -->
+  <section class="order" id="order">
+    <div class="order__card">
+      <h2 class="section-title">Order your figs 🛒</h2>
+      <p class="order__lead">$15 gets you <strong>10 plump figs</strong>. Free delivery included, always.</p>
+
+      <div class="order__grid">
+        <!-- qty picker -->
+        <div class="qty">
+          <p class="qty__label">How many batches of 10?</p>
+          <div class="qty__control">
+            <button type="button" class="qty__btn" id="minus" aria-label="Fewer batches">−</button>
+            <span class="qty__value" id="qtyValue">1</span>
+            <button type="button" class="qty__btn" id="plus" aria-label="More batches">+</button>
+          </div>
+          <p class="qty__figs"><span id="figCount">10</span> figs total</p>
+          <div class="total">
+            <span>Total</span>
+            <span class="total__amount" id="totalAmount">$15</span>
+          </div>
+          <p class="qty__free">🚚 Delivery: <strong>FREE</strong></p>
+        </div>
+
+        <!-- form -->
+        <form class="form" id="orderForm" novalidate>
+          <label>Name
+            <input type="text" name="name" id="name" placeholder="Fig fanatic" required />
+          </label>
+          <label>Phone or email
+            <input type="text" name="contact" id="contact" placeholder="So we can confirm delivery" required />
+          </label>
+          <label>Delivery address
+            <input type="text" name="address" id="address" placeholder="Street, city, Lower Mainland" required />
+          </label>
+          <label>Notes <span class="opt">(optional)</span>
+            <textarea name="notes" rows="2" placeholder="Gate code, best time, extra jammy please…"></textarea>
+          </label>
+          <button type="submit" class="btn btn--big btn--full">Place my fig order 🍇</button>
+          <p class="form__hint">No payment now — we'll text/email to confirm delivery details.</p>
+        </form>
+      </div>
+
+      <div class="confirm" id="confirm" hidden>
+        <div class="confirm__emoji">🎉</div>
+        <h3>Order received!</h3>
+        <p id="confirmMsg"></p>
+        <button type="button" class="btn btn--ghost" id="resetBtn">Place another order</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- story -->
+  <section class="story" id="story">
+    <div class="story__text">
+      <h2 class="section-title">Our little <em>fig estate</em> 🌳</h2>
+      <p>We're a Vancouver family with a handful of fig trees we've fussed over for years. When they fruit, they <em>really</em> fruit — more figs than any one household should keep to itself.</p>
+      <p>So we pick them fresh, box them up, and drive them straight to your door. No warehouses, no shipping trucks, no figs that have seen more of the world than you have. Just honest, ripe, estate-grown figs — the way they're meant to taste.</p>
+    </div>
+    <div class="story__art">🌿🍇🌿</div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer__big">FiggyFresh 🍇</div>
+    <p>Estate-grown figs · Vancouver, BC · Free Lower Mainland delivery</p>
+    <p class="footer__small">10 figs for $15 · Picked fresh daily</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
